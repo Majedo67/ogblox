@@ -1,3 +1,51 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101827"><title>OGBLOX — Play. Create. Share.</title><link rel="stylesheet" href="./styles.css"></head>
-<body><main class="shell"><header class="brand"><span class="brand-mark">O</span><span>OGBLOX</span><span class="era">2016 INSPIRED</span></header><section class="welcome"><p class="eyebrow">YOUR WORLD STARTS HERE</p><h1>Play. Create.<br><span>Share.</span></h1><p class="intro">Jump into community-made worlds or build one of your own.</p><div class="actions"><button id="guest" class="primary">Play as Guest</button><button id="create" class="secondary">Create an Account</button><button id="signin" class="secondary">Sign In</button></div><p id="status" class="status" role="status">Connecting to OGBLOX…</p></section><footer>OGBLOX is an independent fan-made project. Not affiliated with Roblox Corporation.</footer></main><script src="./app.js"></script></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#111827">
+  <title>OGBLOX — Play. Create. Share.</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="OGBLOX home"><span class="brand-icon">O</span><span>OGBLOX</span></a>
+      <span class="era-tag">THE CLASSIC ERA</span>
+    </header>
+
+    <main>
+      <section id="welcome-screen" class="welcome-screen">
+        <div class="hero-copy">
+          <p class="eyebrow">A WORLD BUILT BY PLAYERS</p>
+          <h1>Play. Create.<br><span>Make history.</span></h1>
+          <p class="hero-description">Jump into community-made worlds, meet other players, and build something of your own.</p>
+          <div class="welcome-actions">
+            <button id="guest-button" class="button button-primary">Play as Guest <span>→</span></button>
+            <button id="create-button" class="button button-secondary">Create an Account</button>
+            <button id="signin-button" class="button button-quiet">Sign In</button>
+          </div>
+          <p id="connection-status" class="connection-status" role="status">Connecting to OGBLOX…</p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="sun"></div><div class="cloud cloud-one"></div><div class="cloud cloud-two"></div>
+          <div class="block-world"><div class="block block-back"></div><div class="block block-left"></div><div class="block block-right"></div><div class="ground"></div></div>
+          <div class="art-caption">YOUR NEXT ADVENTURE STARTS HERE</div>
+        </div>
+      </section>
+
+      <section id="discover-screen" class="discover-screen hidden">
+        <div class="section-heading">
+          <div><p class="eyebrow">WELCOME TO OGBLOX</p><h2>Discover experiences</h2><p class="muted">You're exploring as a guest.</p></div>
+          <button id="home-button" class="button button-secondary small-button">← Home</button>
+        </div>
+        <div class="section-bar"><h3>Community games</h3><span class="live-dot">SERVER CONNECTED</span></div>
+        <div id="games-grid" class="games-grid"><div class="empty-state">Loading games…</div></div>
+        <div class="studio-promo"><div><p class="eyebrow">GOT AN IDEA?</p><h3>Your world. Your rules.</h3><p class="muted">OGBLOX Studio is on the roadmap. Build tools are coming in a future update.</p></div><span class="studio-icon">▦</span></div>
+      </section>
+    </main>
+    <footer><span>© 2026 OGBLOX Community Project</span><span>Independent project · Not affiliated with Roblox Corporation</span></footer>
+  </div>
+  <script src="./app.js"></script>
+</body>
+</html>
