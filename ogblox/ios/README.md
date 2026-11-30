@@ -1,0 +1,2 @@
+# OGBLOX for iOS
+Native iOS app source starter. A real IPA still requires an Xcode project, a macOS build environment, testing, and appropriate signing. No IPA is included yet. Use original OGBLOX code and assets.
